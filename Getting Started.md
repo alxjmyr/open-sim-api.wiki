@@ -10,7 +10,7 @@ can be posted to a running instance of the open sim api and will return the outp
     * Scroll to the bottom of this page for a working example
 
 ## Open API Docs
-Documentation of input / output requirements can be found @ `/docs` on a running instance of the Open Sim API
+Documentation of input / output requirements can be found @ `/docs` on a running instance of the Open Sim
 
 ## Input Structure
 Below is a high level overview of the structure of the open sim discrete event simulation input.
@@ -24,6 +24,12 @@ The process array will define the processes that run in the simulation environme
     "sim_def": {}
 }
 ```
+
+For detailed docs on each component of the input look here:
+* [Processes](https://github.com/alexjmeyer92/open-sim-api/wiki/Process-Input)
+* [Queues](https://github.com/alexjmeyer92/open-sim-api/wiki/Queue-Input)
+* [Resources](https://github.com/alexjmeyer92/open-sim-api/wiki/Resource-Input)
+* [Sim Def](https://github.com/alexjmeyer92/open-sim-api/wiki/Sim-Def-Input)
 
 ### Working Example
 Below is a very basic working example of building a simple simulation input for open sim.
