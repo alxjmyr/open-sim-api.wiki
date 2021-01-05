@@ -9,6 +9,9 @@ can be posted to a running instance of the open sim api and will return the outp
 4. Make a `POST` request to the api with a correctly configured `JSON` body
     * Scroll to the bottom of this page for a working example
 
+## Open API Docs
+Documentation of input / output requirements can be found @ `/docs` on a running instance of the Open Sim API
+
 ## Input Structure
 Below is a high level overview of the structure of the open sim discrete event simulation input.
 
